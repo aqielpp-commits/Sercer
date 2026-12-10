@@ -1,6 +1,3 @@
 {
-  "servers": [
-    "http://panel.kaira.biz.id:4240",
-    "http://node-free-sgp.hostkita.xyz:20977"
-  ]
+  "servers": "http://node-free-sgp.hostkita.xyz:20977",
 }
