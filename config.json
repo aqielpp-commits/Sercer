@@ -1,6 +1,9 @@
 {
   "servers": [
     "http://panellegal-putzzpedia.vilopterodactyl.cv:2004"
-  ],
-  "voxagram": "http://panellegal-putzzpedia.vilopterodactyl.cv:2004"
+  {
+  "servers": ["http://panellegal-putzzpedia.vilopterodactyl.cv:2004"],
+  "voxagram": "http://panellegal-putzzpedia.vilopterodactyl.cv:2004",
+  "game": "ws://panellegal-putzzpedia.vilopterodactyl.cv/arena",
+  "otp": "http://panellegal-putzzpedia.vilopterodactyl.cv:2004"
 }
