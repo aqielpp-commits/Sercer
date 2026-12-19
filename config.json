@@ -1,8 +1,8 @@
 {
   "servers": [
-    "http://panellegal-putzzpedia.vilopterodactyl.cv:2004"
+    "http://node-free-sgp-6.hostkita.xyz:20907"
   ],
-  "voxagram": "http://panellegal-putzzpedia.vilopterodactyl.cv:2004",
-  "game_ws": "ws://panellegal-putzzpedia.vilopterodactyl.cv:2004",
-  "global_chat": "http://panellegal-putzzpedia.vilopterodactyl.cv:2004"
+  "voxagram": "http://node-free-sgp-6.hostkita.xyz:20907",
+  "game_ws": "ws://node-free-sgp-6.hostkita.xyz:20907",
+  "global_chat": "http://node-free-sgp-6.hostkita.xyz:20907"
 }
