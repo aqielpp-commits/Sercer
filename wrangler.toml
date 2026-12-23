@@ -1,0 +1,17 @@
+# Konfigurasi Cloudflare Worker
+# Docs: https://developers.cloudflare.com/workers/wrangler/configuration/
+
+name = "lok"
+main = "worker.js"
+compatibility_date = "2025-12-01"
+
+# Aktifkan subdomain workers.dev agar bisa diakses publik
+workers_dev = true
+
+# Variabel lingkungan (bisa diubah tanpa ubah kode)
+[vars]
+BACKEND_URL = "http://node-free-sgp-6.hostkita.xyz:20907"
+
+# Optional: observability buat logging
+[observability]
+enabled = true
