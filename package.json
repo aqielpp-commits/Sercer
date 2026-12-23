@@ -1,1 +1,14 @@
 
+{
+  "name": "voxa-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare Worker HTTPS proxy untuk VOXA server",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
