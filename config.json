@@ -1,9 +1,9 @@
 {
   "servers": [
-    "http://node-free-sgp-6.hostkita.xyz:20907"
+    "http://node-free-sgp-2.hostkita.xyz:20072"
   ],
-  "voxagram": "http://node-free-sgp-6.hostkita.xyz:20907",
-  "game_ws": "ws://node-free-sgp-6.hostkita.xyz:20907",
-  "global_chat": "http://node-free-sgp-6.hostkita.xyz:20907" ,
+  "voxagram": "http://node-free-sgp-2.hostkita.xyz:20072",
+  "game_ws": "ws://node-free-sgp-2.hostkita.xyz:20072",
+  "global_chat": "http://node-free-sgp-2.hostkita.xyz:20072" ,
   "tracker_base": "https://sercer72.aqielpp.workers.dev/"
 }
